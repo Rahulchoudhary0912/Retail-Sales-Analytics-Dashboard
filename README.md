@@ -1,4 +1,4 @@
-# Retail Sales Analytics Dashboard | Power BI
+# git branch -M main | Power BI
 
 An interactive Power BI project built with the Superstore retail sales dataset. The dashboard explores business performance, product profitability, customer activity, and geographic sales patterns to support data-driven decisions.
 
@@ -51,15 +51,15 @@ Add screenshots exported from your completed Power BI report to the `images/` fo
 
 ### 1. Business Overview
 
-![Business Overview Dashboard](images/business-overview.png)
+![Business Overview Dashboard](Images/business-overview.png)
 
 ### 2. Product Performance
 
-![Product Performance Dashboard](images/product-performance.png)
+![Product Performance Dashboard](Images/product-performance.png)
 
 ### 3. Customer Insights
 
-![Customer Insights Dashboard](images/customer-insights.png)
+![Customer Insights Dashboard](Images/customer-insights.png)
 
 > **To add the screenshots:** Create an `images` folder in the repository, save each Power BI page screenshot with the exact filename shown above, and upload the folder to GitHub. Replace the image links if you choose different filenames.
 
